@@ -1,0 +1,6 @@
+{
+  "name": "ExportBridge AI",
+  "description": "B2B seller storefront-to-brief generator and one-click dispatch launchpad for AI networking superconnectors and human export advisors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
